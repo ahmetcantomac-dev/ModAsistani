@@ -1,0 +1,6 @@
+@ModAsistaniAPI_HostAddress = http://localhost:5133
+
+GET {{ModAsistaniAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
